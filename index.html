@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+      body{
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(189, 189, 189);
+      }
+      .header{
+           background-color: rgb(54, 148, 255);
+           display: flex;
+           align-items: center;
+           padding: 20px;
+           justify-content: space-between;
+      }
+      a{
+        color: white;
+      }
+      span{
+        background-color: white;
+        color: rgb(54, 148, 255);
+      }
+      main{
+        display: flex;
+      }
+      .hero{
+        background-color: purple;
+      }
+      .footer{
+        background-color:  rgb(54, 148, 255);
+      }
+      .oi1{
+        padding: 20px;
+        background-color: white;
+        border-radius: 1%;
+      }
+      .um, .oi2, .oi3{
+        background-color: white;
+        border-radius: 1%;
+        align-items: center;
+        padding: 20px;
+      }
+      .um{
+        display: flex;
+        gap: 20px;
+      }
+      .screen-img{
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 23px
+      }
+      .tipos-smart{
+        display: flex;
+        gap: 10px;
+      }
+       .tipos-smart img{
+        border: 1px solid gray;
+         border-radius: 10%;
+       }
+      .details{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .armazenamento{
+        display: flex;
+        gap: 10px;
+      }
+      .tipo{
+        border: 1px solid gray;
+        padding: 10px;
+        width: 80px;
+        text-align: center;
+        border-radius: 10%;
+        
+      }
+.main {
+    margin-top: 10px;
+    display: flex; 
+    gap: 10px;/* Transforma a div .main em um container flex */
+    
+}
+.preco{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.oi3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.oi3 button{
+  padding: 20px;
+  width: 100%;
+  background-color: green;
+  border-radius: 10px;
+  border-style: none;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+.oi2 div{
+    background-color: rgb(207, 207, 207);
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.oi1{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.preco b{
+    font-size: 30px;
+}
+.preco a{
+    color:  rgb(54, 148, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+     <div class="header">
+        <img src="img/logo-magalu.png" width="150">
+        <div class="nav">
+            <a href="">Ofertas do dia</a>
+            <a href="">Celulares</a>
+            <a href="">Eletrodomésticos</a>
+            <a href="">TV e Vídeo</a>
+            <a href="">Informática</a>
+            <span>Compre pelo tel: 0800 70 70 70</span>
+        </div>
+    </div>
+    <div class="main">
+        <div class="um">
+            <img src="https://m.magazineluiza.com.br/a-static/420x420/apple-iphone-17-pro-max-256gb-prateado-69-48mp-ios-5g/magazineluiza/240588500/2760ed645ef5c7f717819837dd17051e.jpg" width="350px" alt="iPhone17">
+            <div class="screen-img">
+                <h2>Apple iPhone 17 Pro Max 256GB Prateado 6,9" 48MP iOS 5G</h2>
+                <p>Armazenamento interno <b>256GB</b></p>
+                <div class="armazenamento">
+                    <div class="tipo">1TB</div>
+                    <div class="tipo">256GB</div>
+                    <div class="tipo">2TB</div>
+                    <div class="tipo">512GB</div>
+                </div>
+                <div class="details">
+                <p>Cor <b>Prateado</b></p>
+                <div class="tipos-smart">
+                    <img src="https://a-static.mlcdn.com.br/64x64/apple-iphone-17-pro-max-256gb-azul-intenso-69-48mp-ios-5g/magazineluiza/240589600/bd811adad9599ed3fb2201d30f4c1964.jpg" alt="">
+                    <img src="https://a-static.mlcdn.com.br/64x64/apple-iphone-17-pro-max-256gb-laranja-cosmico-69-48mp-ios-5g/magazineluiza/240585900/e646ddebfa8fc55ca77f2ac24cb637f1.jpg" alt="">
+                    <img src="https://m.magazineluiza.com.br/a-static/420x420/apple-iphone-17-pro-max-256gb-prateado-69-48mp-ios-5g/magazineluiza/240588500/2760ed645ef5c7f717819837dd17051e.jpg" width="64px" alt="">
+                </div>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="preco">
+            <div class="oi1">
+                <p></p>
+                <div>
+                    <p>10% OFF no PIX</p>
+                </div>
+                <p><b>R$11.249</b>,10 no Pix <br> ou R$ 12.499,00 em 10x de R$ 1.249,90 sem juros <br> ou 21x de R$ 595,19 sem juros no Cartão Magalu<</p>
+                <a href="#">Ver opções de pagamento</a>
+            </div>
+            <div class="oi2">
+                <div>
+                    Calcular frete e prazo
+                </div>
+            </div>
+            <div class="oi3">
+                <button>Adicionar na sacola</button>
+                <button>Comprar agora</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
